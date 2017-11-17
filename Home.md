@@ -12,3 +12,5 @@
 [递归神经网络](https://feisky.xyz/machine-learning/rnn/)
 
 [追根溯源！一图看尽深度学习架构谱系](https://www.jiqizhixin.com/articles/2017-11-07-3)
+
+[CS224n: Natural Language Processing with Deep Learning](http://web.stanford.edu/class/cs224n/)
